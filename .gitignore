@@ -1,0 +1,16 @@
+terraform-provider-pangolin
+dist/
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.plan
+.idea/
+.vscode/
+.claude
+
+# Credentials and secrets — never commit
+.env
+.envrc
+.api-token*
+*.token
+secrets/
